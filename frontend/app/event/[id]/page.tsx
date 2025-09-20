@@ -243,7 +243,7 @@ export default function EventDetailPage() {
         return;
       }
 
-      const response = await fetch(`http://localhost:3000/api/event/${params.id}/post`, {
+      const response = await fetch(`https://api-small-step-for-earth.portos.cloud/api/event/${params.id}/post`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -302,7 +302,7 @@ export default function EventDetailPage() {
         return;
       }
 
-      const response = await fetch(`http://localhost:3000/api/event/post/${postId}/comment`, {
+      const response = await fetch(`https://api-small-step-for-earth.portos.cloud/api/event/post/${postId}/comment`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -349,7 +349,7 @@ export default function EventDetailPage() {
         return;
       }
 
-      const response = await fetch(`http://localhost:3000/api/event/comment/${commentId}/reply`, {
+      const response = await fetch(`https://api-small-step-for-earth.portos.cloud/api/event/comment/${commentId}/reply`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -405,7 +405,7 @@ export default function EventDetailPage() {
       }
 
       const endpoint = isCurrentlyLiked ? 'unlike' : 'like';
-      const response = await fetch(`http://localhost:3000/api/event/${eventId}/${endpoint}`, {
+      const response = await fetch(`https://api-small-step-for-earth.portos.cloud/api/event/${eventId}/${endpoint}`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -446,7 +446,7 @@ export default function EventDetailPage() {
       }
 
       const endpoint = isCurrentlyUpvoted ? 'remove-upvote' : 'upvote';
-      const response = await fetch(`http://localhost:3000/api/event/post/${postId}/${endpoint}`, {
+      const response = await fetch(`https://api-small-step-for-earth.portos.cloud/api/event/post/${postId}/${endpoint}`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -589,7 +589,7 @@ export default function EventDetailPage() {
         throw new Error('Authentication token not found');
       }
 
-      const verifyUrl = `http://localhost:3000/api/event/${event.id}/verify`;
+      const verifyUrl = `https://api-small-step-for-earth.portos.cloud/api/event/${event.id}/verify`;
       console.log('Verify URL:', verifyUrl);
       
       const verifyResponse = await fetch(verifyUrl, {
